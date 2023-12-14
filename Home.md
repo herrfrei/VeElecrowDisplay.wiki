@@ -1,6 +1,6 @@
 # Victron VenusOs package for 5" HDMI 800 x 480 Capacitive Touch LCD Display
 
-I cannot name the manufacurer of the display - it looks similar to the Elecrow RC050 device, but features a mechanical 
+I cannot name the manufacurer of the display - I bought it from e**y as "Raspberry Pi 5" HD 800*480 Capacitive Touchscreen Display+USB HD Interface Q1N4" in 2019. It looks similar to the Elecrow RC050 device, but features a mechanical 
 backlight switch. Display and touchscreen setup should also work with other displays like the RC050, but you need to 
 figure out how to switch the backlight with a GPIO pin.
 
